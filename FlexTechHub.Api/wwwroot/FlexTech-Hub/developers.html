@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FlexTechHub API</title>
+<meta name="description" content="Sell airtime, data and bills from your own app with the FlexTechHub API.">
+<meta name="theme-color" content="#f5f4f8">
+<link rel="icon" href="img/ui/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/flex.css">
+</head>
+<body data-page="developers" data-script="developers">
+<a class="skip-link" href="#main">Skip to content</a>
+<div id="site-header"></div>
+<main id="main">
+<div class="wrap page-head"><h1>Put recharge inside your own app</h1><p class="lead">One REST API for airtime, data, electricity, TV and exam PINs. You send a request, we deliver and call your webhook.</p><div class="hero-links"><a class="btn btn-primary" href="API.html#/developer">Get a test key</a></div></div>
+<div class="wrap split" style="align-items:start">
+  <div class="stack-l"><div><h2>One call to buy data</h2><p style="margin-top:12px">Send the network, plan and phone number. Add your own reference so a retry never charges twice.</p></div>
+  <dl class="slip-rows card"><div><dt>Base URL</dt><dd class="mono">/api/v1</dd></div><div><dt>Sign-in</dt><dd>Bearer key, from your server only</dd></div><div><dt>Amounts</dt><dd>Naira, as numbers</dd></div><div><dt>Status</dt><dd>success, pending or refunded</dd></div></dl>
+  <div class="note note-warn"><i data-icon="triangle-alert"></i><span>Never put a key in a web page or a mobile app. Anyone can read it there and spend your balance.</span></div></div>
+  <div class="stack"><pre class="code" tabindex="0" aria-label="Example request"><code>POST /api/v1/data
+Authorization: Bearer YOUR_TEST_KEY
+
+{
+  "network": "mtn",
+  "plan": "m6",
+  "phone": "08030001234",
+  "reference": "order-1042"
+}</code></pre><pre class="code" tabindex="0" aria-label="Example response"><code>{
+  "status": "success",
+  "reference": "FTH-261220-481920",
+  "charged": 1406.5,
+  "balance": 23444
+}</code></pre></div>
+</div>
+<section class="section"><div class="wrap"><h2 style="margin-bottom:24px">Endpoints</h2><div class="card table-scroll" style="padding:0"><table class="table"><thead><tr><th>Method</th><th>Path</th><th>What it does</th></tr></thead><tbody>
+<tr><td class="mono strong">POST</td><td class="mono">/airtime</td><td>Send airtime to a phone number</td></tr><tr><td class="mono strong">POST</td><td class="mono">/data</td><td>Send a data plan</td></tr><tr><td class="mono strong">GET</td><td class="mono">/data/plans</td><td>List plans and your price for each</td></tr><tr><td class="mono strong">POST</td><td class="mono">/electricity</td><td>Buy a token or pay a bill</td></tr><tr><td class="mono strong">POST</td><td class="mono">/cable</td><td>Renew DStv, GOtv or StarTimes</td></tr><tr><td class="mono strong">POST</td><td class="mono">/exam-pins</td><td>Buy WAEC, NECO, JAMB or NABTEB PINs</td></tr><tr><td class="mono strong">GET</td><td class="mono">/transactions/{reference}</td><td>Check one transaction</td></tr><tr><td class="mono strong">GET</td><td class="mono">/balance</td><td>Read your wallet balance</td></tr></tbody></table></div></div></section>
+</main>
+<footer id="site-footer"></footer>
+<script defer src="js/config.js"></script>
+<script defer src="js/icons.js"></script>
+<script defer src="js/data.js"></script>
+<script defer src="js/ui.js"></script>
+<script defer src="js/parts.js"></script>
+<script defer src="js/mock-api.js"></script>
+<script defer src="js/content.js"></script>
+<script defer src="js/site.js"></script>
+<script defer src="js/pages/public.js"></script>
+</body>
+</html>

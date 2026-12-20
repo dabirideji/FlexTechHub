@@ -1,240 +1,29 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FlexTechHub: Payment Platform</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FlexTechHub wallet</title>
+<meta name="description" content="Buy airtime and data, pay bills and follow your courses.">
+<meta name="theme-color" content="#f5f4f8">
+<link rel="icon" href="img/ui/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/flex.css">
+<link rel="stylesheet" href="css/app.css">
 </head>
-<body class="p-8 bg-gray-100 min-h-screen">
-    <div class="container mx-auto bg-white shadow-lg rounded-lg p-6">
-        <h1 class="text-3xl font-bold text-center text-gray-800 mb-6">FlexTechHub: FlexPay</h1>
-        
-        <!-- Navigation Grid -->
-        <div class="grid lg:grid-cols-4 md:grid-cols-3 gap-4 mb-6">
-            <div id="showAirtimeForm" class="border-[#ff6600] border hover:bg-[#ff6600] hover:text-white cursor-pointer hover:shadow-lg rounded-full h-14 flex items-center justify-center font-semibold">
-                Buy Airtime
-            </div>
-            <div id="showDataForm" class="border-[#ff6600] border hover:bg-[#ff6600] hover:text-white cursor-pointer hover:shadow-lg rounded-full h-14 flex items-center justify-center font-semibold">
-                Buy Data Bundle
-            </div>
-            <div id="showElectricityForm" class="border-[#ff6600] border hover:bg-[#ff6600] hover:text-white cursor-pointer hover:shadow-lg rounded-full h-14 flex items-center justify-center font-semibold">
-                Pay Electricity Bill
-            </div>
-            <div id="checkBalanceButton" class="border-[#ff6600] border hover:bg-[#ff6600] hover:text-white cursor-pointer hover:shadow-lg rounded-full h-14 flex items-center justify-center font-semibold">
-                Check Wallet Balance
-            </div>
-        </div>
+<body data-page="app">
+<a class="skip-link" href="#main">Skip to content</a>
 
-        <!-- Airtime Form -->
-        <div id="airtimeForm" class="form hidden">
-            <div class="mb-4">
-                <label for="airtimeNetwork" class="block font-semibold mb-2">Mobile Network</label>
-                <select id="airtimeNetwork" class="w-full border border-gray-300 rounded p-2">
-                    <option value="01">MTN</option>
-                    <option value="02">Glo</option>
-                    <option value="03">Etisalat</option>
-                    <option value="04">Airtel</option>
-                </select>
-            </div>
-            <div class="mb-4">
-                <label for="airtimeAmount" class="block font-semibold mb-2">Airtime Amount</label>
-                <input type="number" id="airtimeAmount" class="w-full border border-gray-300 rounded p-2" placeholder="Enter amount in Naira">
-            </div>
-            <div class="mb-4">
-                <label for="airtimeMobileNumber" class="block font-semibold mb-2">Recipient Mobile Number</label>
-                <input type="text" id="airtimeMobileNumber" class="w-full border border-gray-300 rounded p-2" placeholder="Enter mobile number">
-            </div>
-            <button id="buyAirtimeButton" class="w-full bg-[#ff6600] text-white rounded-full p-3 font-semibold hover:bg-orange-700">Buy Airtime</button>
-        </div>
-
-        <!-- Data Bundle Form -->
-        <div id="dataForm" class="form hidden">
-            <div class="mb-4">
-                <label for="mobileNetwork" class="block font-semibold mb-2">Mobile Network</label>
-                <select id="mobileNetwork" class="w-full border border-gray-300 rounded p-2">
-                    <option value="01">MTN</option>
-                    <option value="02">Glo</option>
-                    <option value="03">Etisalat</option>
-                    <option value="04">Airtel</option>
-                </select>
-            </div>
-            <div class="mb-4">
-                <label for="dataPlan" class="block font-semibold mb-2">Data Plan</label>
-                <select id="dataPlan" class="w-full border border-gray-300 rounded p-2">
-                    <option value="1500.01">1.5GB - N585.00 (MTN)</option>
-                    <option value="1000">1GB - N263.00 (MTN)</option>
-                    <option value="2000">2GB - N526.00 (MTN)</option>
-                    <option value="5000">5GB - N1,315.00 (MTN)</option>
-                </select>
-            </div>
-            <div class="mb-4">
-                <label for="dataMobileNumber" class="block font-semibold mb-2">Recipient Mobile Number</label>
-                <input type="text" id="dataMobileNumber" class="w-full border border-gray-300 rounded p-2" placeholder="Enter mobile number">
-            </div>
-            <button id="buyDataButton" class="w-full bg-[#ff6600] text-white rounded-full p-3 font-semibold hover:bg-orange-700">Buy Data Bundle</button>
-        </div>
-
-        <!-- Electricity Bill Payment Form -->
-        <div id="electricityForm" class="form hidden">
-            <div class="mb-4">
-                <label for="electricityProvider" class="block font-semibold mb-2">Electricity Provider</label>
-                <select id="electricityProvider" class="w-full border border-gray-300 rounded p-2">
-                    <option value="PHCN">PHCN</option>
-                    <!-- Add more providers as needed -->
-                </select>
-            </div>
-            <div class="mb-4">
-                <label for="electricityAmount" class="block font-semibold mb-2">Amount</label>
-                <input type="number" id="electricityAmount" class="w-full border border-gray-300 rounded p-2" placeholder="Enter amount in Naira">
-            </div>
-            <div class="mb-4">
-                <label for="electricityAccountNumber" class="block font-semibold mb-2">Account Number</label>
-                <input type="text" id="electricityAccountNumber" class="w-full border border-gray-300 rounded p-2" placeholder="Enter account number">
-            </div>
-            <button id="payElectricityButton" class="w-full bg-[#ff6600] text-white rounded-full p-3 font-semibold hover:bg-orange-700">Pay Electricity Bill</button>
-        </div>
-
-        <!-- Response Container -->
-        <div id="responseContainer" class="hidden mt-6 p-4 bg-blue-50 border border-blue-100 rounded-lg"></div>
-    </div>
-
-    <script>
-        function showForm(formId) {
-            document.querySelectorAll('.form').forEach(form => {
-                form.classList.add('hidden');
-            });
-            document.getElementById(formId).classList.remove('hidden');
-        }
-
-        document.getElementById('showAirtimeForm').addEventListener('click', () => showForm('airtimeForm'));
-        document.getElementById('showDataForm').addEventListener('click', () => showForm('dataForm'));
-        document.getElementById('showElectricityForm').addEventListener('click', () => showForm('electricityForm'));
-
-        const customerID = 'CK100954778';
-        const apiKey = '099P068THTRKJ56L9ZRYWS07L5MR9LPV226581Y2G1HCUS52NMI6216823DP3Z5B';
-        const callBackURL = 'http://localhost:5233/FlexTech-Hub/ApiSuccess.html';
-
-        function handleResponse(data) {
-            const responseContainer = document.getElementById('responseContainer');
-            responseContainer.classList.remove('hidden');
-            if (data.status === 'ORDER_RECEIVED') {
-                responseContainer.innerHTML = `<p>Order received! Transaction ID: ${data.orderid}</p>`;
-                Swal.fire('Success!', `Order received! Transaction ID: ${data.orderid}`, 'success');
-            } else {
-                responseContainer.innerHTML = `<p>Order failed: ${data.status}</p>`;
-                Swal.fire('Error!', `Order failed: ${data.status}`, 'error');
-            }
-        }
-
-        function handleError(error) {
-            console.error('Error:', error);
-            const responseContainer = document.getElementById('responseContainer');
-            responseContainer.classList.remove('hidden');
-            responseContainer.innerHTML = `<p>An error occurred while processing the request. Please try again.</p>`;
-            Swal.fire('Error!', 'An error occurred while processing the request. Please try again.', 'error');
-        }
-
-        document.getElementById('buyDataButton').addEventListener('click', function() {
-            const mobileNetwork = document.getElementById('mobileNetwork').value;
-            const dataPlan = document.getElementById('dataPlan').value;
-            const mobileNumber = document.getElementById('dataMobileNumber').value;
-
-            if (!mobileNumber) {
-                Swal.fire('Error!', 'Please enter the mobile number.', 'error');
-                return;
-            }
-
-            const data = {
-                customerID,
-                apiKey,
-                callBackURL,
-                serviceID: 'DATA',
-                network: mobileNetwork,
-                amount: dataPlan,
-                mobileNumber,
-            };
-
-            const apiURL = `https://www.nellobytesystems.com/APIBuy.asp?UserID=${customerID}&APIKey=${apiKey}&MobileNetwork=${mobileNetwork}&DataPlan=${dataPlan}&MobileNumber=${mobileNumber}&CallBackURL=${callBackURL}`;
-
-fetch(apiURL, { method: 'GET' })
-    .then(response => response.json())
-    .then(handleResponse)
-    .catch(handleError);
-});
-
-        document.getElementById('buyAirtimeButton').addEventListener('click', function() {
-            const airtimeNetwork = document.getElementById('airtimeNetwork').value;
-            const airtimeAmount = document.getElementById('airtimeAmount').value;
-            const airtimeMobileNumber = document.getElementById('airtimeMobileNumber').value;
-
-            if (!airtimeMobileNumber) {
-                Swal.fire('Error!', 'Please enter the mobile number.', 'error');
-                return;
-            }
-
-            const data = {
-                customerID,
-                apiKey,
-                callBackURL,
-                serviceID: 'AIRTIME',
-                network: airtimeNetwork,
-                amount: airtimeAmount,
-                mobileNumber: airtimeMobileNumber,
-            };
-            const apiURL = `https://www.nellobytesystems.com/APIBuyAirtime.asp?UserID=${customerID}&APIKey=${apiKey}&MobileNetwork=${airtimeNetwork}&Amount=${airtimeAmount}&MobileNumber=${airtimeMobileNumber}&CallBackURL=${callBackURL}`;
-
-fetch(apiURL, { method: 'GET' })
-    .then(response => response.json())
-    .then(handleResponse)
-    .catch(handleError);
-});
-
-        document.getElementById('payElectricityButton').addEventListener('click', function() {
-            const electricityProvider = document.getElementById('electricityProvider').value;
-            const electricityAmount = document.getElementById('electricityAmount').value;
-            const electricityAccountNumber = document.getElementById('electricityAccountNumber').value;
-
-            if (!electricityAccountNumber) {
-                Swal.fire('Error!', 'Please enter the account number.', 'error');
-                return;
-            }
-
-            const data = {
-                customerID,
-                apiKey,
-                callBackURL,
-                serviceID: 'ELECTRICITY',
-                provider: electricityProvider,
-                amount: electricityAmount,
-                accountNumber: electricityAccountNumber,
-            };
-
-            const apiURL = `https://www.nellobytesystems.com/APIPayElectricity.asp?UserID=${customerID}&APIKey=${apiKey}&Provider=${electricityProvider}&Amount=${electricityAmount}&AccountNumber=${electricityAccountNumber}&CallBackURL=${callBackURL}`;
-
-        fetch(apiURL, { method: 'GET' })
-            .then(response => response.json())
-            .then(handleResponse)
-            .catch(handleError);
-    });
-
-        document.getElementById('checkBalanceButton').addEventListener('click', function() {
-            const data = {
-                customerID,
-                apiKey,
-            };
-
-            fetch(`https://www.nellobytesystems.com/APIWalletBalance.asp?UserId=${customerID}&APIKey=${apiKey}`, {
-                method: 'GET',
-                headers: { 'Content-Type': 'application/json' },
-            })
-            .then(response => response.json())
-            .then(function(data) {
-                Swal.fire('Balance Info', `Your current balance is: N${data.balance}`, 'info');
-            })
-            .catch(handleError);
-        });
-    </script>
+<script defer src="js/config.js"></script>
+<script defer src="js/icons.js"></script>
+<script defer src="js/data.js"></script>
+<script defer src="js/ui.js"></script>
+<script defer src="js/parts.js"></script>
+<script defer src="js/mock-api.js"></script>
+<script defer src="js/app/shell.js"></script>
+<script defer src="js/app/views-pay.js"></script>
+<script defer src="js/app/views-wallet.js"></script>
+<script defer src="js/app/views-account.js"></script>
+<script defer src="js/app/router.js"></script>
 </body>
 </html>

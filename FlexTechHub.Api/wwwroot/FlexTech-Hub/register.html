@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Create your FlexTechHub account</title>
+<meta name="description" content="Open a free FlexTechHub wallet.">
+<meta name="theme-color" content="#f5f4f8">
+<link rel="icon" href="img/ui/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/flex.css">
+</head>
+<body data-page="auth" data-script="register">
+<a class="skip-link" href="#main">Skip to content</a>
+<main class="auth" id="main">
+  <div class="auth-main"><div class="auth-box">
+    <a data-logo href="index.html">FlexTechHub</a>
+    <div class="stack-s"><h1>Create your account</h1><p>It is free. Already have one? <a href="login.html" data-keep-next>Log in</a></p></div>
+    <form class="stack" novalidate>
+      <div class="form-grid"><div class="field"><label for="reg-first">First name</label><input class="input" id="reg-first" name="firstName" autocomplete="given-name"><span class="error" id="reg-first-error"></span></div>
+      <div class="field"><label for="reg-last">Last name</label><input class="input" id="reg-last" name="lastName" autocomplete="family-name"><span class="error" id="reg-last-error"></span></div></div>
+      <div class="field"><label for="reg-email">Email</label><input class="input" id="reg-email" name="email" type="email" autocomplete="email"><span class="error" id="reg-email-error"></span></div>
+      <div class="field"><label for="reg-phone">Phone number</label><input class="input" id="reg-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="0803 000 1234"><span class="error" id="reg-phone-error"></span></div>
+      <div class="field"><label for="reg-password">Password</label><div class="affix"><input class="input" id="reg-password" name="password" type="password" autocomplete="new-password"><span class="affix-end"><button class="icon-btn" type="button" data-peek="reg-password" aria-label="Show password"><i data-icon="eye"></i></button></span></div><span class="hint">At least 8 characters</span><span class="error" id="reg-password-error"></span></div>
+      <div class="field"><label for="reg-code">Referral code <span class="muted">(optional)</span></label><input class="input mono" id="reg-code" name="code" maxlength="12" autocomplete="off"></div>
+      <button class="btn btn-primary btn-block" type="submit">Create account</button>
+      <p class="hint">By creating an account you agree to our <a href="terms.html">terms</a> and <a href="privacy.html">privacy notice</a>.</p>
+      <p class="hint" data-demo-only>This is a demo. Please do not use a real password.</p>
+    </form>
+  </div></div>
+  <aside class="auth-side"><h2>Buy it, get a slip, done</h2>
+    <div class="slip-shadow" aria-hidden="true"><div class="slip"><span class="row strong"><i data-icon="circle-check" class="ok"></i>Done</span><div class="slip-hero"><span class="amount">₦1,435.50</span><span>MTN 5GB data</span></div><hr class="slip-cut"><dl class="slip-rows"><div><dt>Phone</dt><dd>0803 000 1234</dd></div><div><dt>Valid for</dt><dd>30 days</dd></div><div><dt>You saved</dt><dd>₦14.50</dd></div></dl></div></div></aside>
+</main>
+<script defer src="js/config.js"></script>
+<script defer src="js/icons.js"></script>
+<script defer src="js/data.js"></script>
+<script defer src="js/ui.js"></script>
+<script defer src="js/parts.js"></script>
+<script defer src="js/mock-api.js"></script>
+<script defer src="js/pages/auth.js"></script>
+</body>
+</html>

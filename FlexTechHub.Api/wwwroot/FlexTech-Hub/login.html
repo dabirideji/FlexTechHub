@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Log in to FlexTechHub</title>
+<meta name="description" content="Log in to your FlexTechHub wallet.">
+<meta name="theme-color" content="#f5f4f8">
+<link rel="icon" href="img/ui/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/flex.css">
+</head>
+<body data-page="auth" data-script="login">
+<a class="skip-link" href="#main">Skip to content</a>
+<main class="auth" id="main">
+  <div class="auth-main"><div class="auth-box">
+    <a data-logo href="index.html">FlexTechHub</a>
+    <div class="stack-s"><h1>Welcome back</h1><p>New here? <a href="register.html" data-keep-next>Create a free account</a></p></div>
+    <form class="stack" novalidate>
+      <div class="field"><label for="login-id">Email or phone number</label><input class="input" id="login-id" name="id" autocomplete="username"><span class="error" id="login-id-error"></span></div>
+      <div class="field"><div class="row between"><label class="field-label" for="login-password">Password</label><a class="small" href="forgot-password.html">Forgot it?</a></div>
+        <div class="affix"><input class="input" id="login-password" name="password" type="password" autocomplete="current-password"><span class="affix-end"><button class="icon-btn" type="button" data-peek="login-password" aria-label="Show password"><i data-icon="eye"></i></button></span></div><span class="error" id="login-password-error"></span></div>
+      <div class="note note-bad" data-error role="alert" hidden><i data-icon="circle-alert"></i><span></span></div>
+      <button class="btn btn-primary btn-block" type="submit">Log in</button>
+    </form>
+    <div class="stack" data-demo-only><div class="divider">or</div><button class="btn btn-line btn-block" type="button" data-demo><i data-icon="wallet"></i>Look around with a demo account</button><p class="hint">This is a demo. Please do not use a real password.</p></div>
+  </div></div>
+  <aside class="auth-side"><h2>One wallet for light, data and lessons</h2>
+    <div class="slip-shadow" aria-hidden="true"><div class="slip"><span class="row strong"><i data-icon="zap"></i>Electricity token</span><div class="slip-hero"><span class="amount">₦5,000</span><span>Ikeja Electric</span></div><div class="pin-line"><div><span class="hint">Token</span><strong class="mono">4821 0937 5516 2048 7731</strong></div></div><hr class="slip-cut"><dl class="slip-rows"><div><dt>Units</dt><dd>23.9 kWh</dd></div><div><dt>You saved</dt><dd>₦15</dd></div></dl></div></div></aside>
+</main>
+<script defer src="js/config.js"></script>
+<script defer src="js/icons.js"></script>
+<script defer src="js/data.js"></script>
+<script defer src="js/ui.js"></script>
+<script defer src="js/parts.js"></script>
+<script defer src="js/mock-api.js"></script>
+<script defer src="js/pages/auth.js"></script>
+</body>
+</html>
