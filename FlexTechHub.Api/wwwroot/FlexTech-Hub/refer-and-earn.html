@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Refer and earn with FlexTechHub</title>
+<meta name="description" content="Invite people, earn a share of their upgrade, and withdraw it to your wallet.">
+<meta name="theme-color" content="#f5f4f8">
+<link rel="icon" href="img/ui/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/flex.css">
+</head>
+<body data-page="refer" data-script="refer">
+<a class="skip-link" href="#main">Skip to content</a>
+<div id="site-header"></div>
+<main id="main">
+<div class="wrap page-head"><h1>Bring people in. Get paid when they upgrade.</h1><p class="lead">Share your link. When someone you invited moves up a plan, a share of their one-time fee goes straight to your commission balance.</p></div>
+<div class="wrap">
+  <div class="calc">
+    <form class="stack-l" id="calc" onsubmit="return false">
+      <fieldset class="choices choices-fill"><legend>Your plan</legend><span id="calc-tiers" style="display:contents"></span></fieldset>
+      <div class="field"><label for="calc-people">People who upgrade through you each month: <output id="calc-people-out">12</output></label><input class="range" id="calc-people" type="range" min="1" max="60" value="12"></div>
+      <fieldset class="choices choices-fill"><legend>Plan they choose</legend><span id="calc-targets" style="display:contents"></span></fieldset>
+    </form>
+    <div class="slip-shadow"><div class="slip" aria-live="polite"><span class="strong">Commission in a month</span><div class="slip-hero"><span class="amount" id="calc-total" style="font-size:3rem"></span></div><hr class="slip-cut"><dl class="slip-rows" id="calc-rows"></dl><p class="hint" style="margin-top:14px">An example, not a promise. You earn only when people upgrade.</p></div></div>
+  </div>
+</div>
+<section class="section"><div class="wrap"><div class="section-head"><h2>Compare the plans</h2><p>You pay the fee once. When you move up later, you only pay the difference.</p></div><div class="card table-scroll" style="padding:0" data-tier-table="light" tabindex="0" role="region" aria-label="Plans compared"></div></div></section>
+<section class="section"><div class="wrap split" style="align-items:start"><div class="stack"><h2>How the money reaches you</h2><p class="lead">Commission is separate from your wallet until you move it, so you can see what you earned.</p><div><a class="btn btn-primary" href="API.html#/referrals">Get my link</a></div></div>
+<ol class="steps" style="margin-top:0"><li><h3>Share your link or code</h3><p>Anyone who signs up with it is linked to you for good.</p></li><li><h3>They upgrade</h3><p>Your share is worked out from your plan on that day.</p></li><li><h3>You withdraw</h3><p>Move any amount to your wallet, then spend it or use it for your own upgrade.</p></li></ol></div></section>
+<section class="section"><div class="wrap-narrow"><h2 style="margin-bottom:24px">Referral questions</h2><div class="faq" data-faq="referral"></div></div></section>
+</main>
+<footer id="site-footer"></footer>
+<script defer src="js/config.js"></script>
+<script defer src="js/icons.js"></script>
+<script defer src="js/data.js"></script>
+<script defer src="js/ui.js"></script>
+<script defer src="js/parts.js"></script>
+<script defer src="js/mock-api.js"></script>
+<script defer src="js/content.js"></script>
+<script defer src="js/site.js"></script>
+<script defer src="js/pages/public.js"></script>
+</body>
+</html>

@@ -1,204 +1,499 @@
 [
-    {
-        "title": "AWS Complete Bootcamp Course",
-        "duration": "4 months",
-        "students": 25,
-        "rating": 4.5,
-        "price": "₦9,000",
-        "coverImage": "https://th.bing.com/th/id/OIG3.EFslLvYAflN7ahtTgjsO?w=270&h=270&c=6&r=0&o=5&pid=ImgGn",
-        "links": [
-            "https://www.youtube.com/watch?v=zA8guDqfv40&list=WL&index=5"
-        ]
-    },
-    {
-        "title": "CompTIA IT Fundamentals",
-        "duration": "01h 30m",
-        "students": 25,
-        "rating": 4.5,
-        "price": "₦7,000",
-        "coverImage": "https://th.bing.com/th/id/OIG2.4DiStEYeUzGSdsLFPxDt?w=270&h=270&c=6&r=0&o=5&pid=ImgGn",
-        "links": [
-            "https://www.youtube.com/watch?v=WWbP246ZWck&list=WL&index=6"
-        ]
-    },
-    {
-        "title": "How to start Day Trading from ZERO",
-        "duration": "2 months",
-        "students": 25,
-        "rating": 4.0,
-        "price": "₦10,000",
-        "coverImage": "https://th.bing.com/th/id/OIG1.O6IftmlQs1CJJzFPmWvx?w=270&h=270&c=6&r=0&o=5&pid=ImgGn",
-        "links": [
-            "https://www.youtube.com/watch?v=UvXnnFPB1TY&list=WL&index=11"
-        ]
-    },
-    {
-        "title": "Power BI Full Course for Beginners",
-        "duration": "3 months",
-        "students": 25,
-        "rating": 4.8,
-        "price": "₦15,000",
-        "coverImage": "https://th.bing.com/th/id/OIG2.cwqpGezDlijQbhxcBlS4?w=270&h=270&c=6&r=0&o=5&pid=ImgGn",
-        "links": [
-            "https://www.youtube.com/watch?v=31ORJa4WO9s&list=WL&index=21"
-        ]
-    },
-    {
-        "title": "Python Full Course for Beginners",
-        "duration": "6 months",
-        "students": 25,
-        "rating": 4.7,
-        "price": "₦12,000",
-        "coverImage": "https://th.bing.com/th/id/OIG2.XaNN63Lr2b5k30zZbtr9?w=270&h=270&c=6&r=0&o=5&pid=ImgGn",
-        "links": [
-            "https://www.youtube.com/watch?v=H2EJuAcrZYU&list=WL&index=162"
-        ]
-    },
-    {
-        "title": "Cybersecurity for Beginners",
-        "duration": "5 months",
-        "students": 25,
-        "rating": 4.6,
-        "price": "₦14,000",
-        "coverImage": "https://th.bing.com/th/id/OIG1.8_fnSTgVA8vOnhVmhPUq?w=270&h=270&c=6&r=0&o=5&pid=ImgGn",
-        "links": [
-            "https://www.youtube.com/watch?v=s19BxFpoSd0&list=WL&index=177",
-            "https://www.youtube.com/watch?v=6KZyR1xJvY0&list=WL&index=386&t=18s"
-        ]
-    },
-    {
-        "title": "DevOps Engineering Course for Beginners",
-        "duration": "4 months",
-        "students": 25,
-        "rating": 4.4,
-        "price": "₦11,000",
-        "coverImage": "https://th.bing.com/th/id/OIG1.01lAVerl.OZs9fbB1PdN?w=270&h=270&c=6&r=0&o=5&pid=ImgGn",
-        "links": [
-            "https://www.youtube.com/watch?v=j5Zsa_eOXeY&list=WL&index=270"
-        ]
-    },
-    {
-        "title": "IBM IT Support Course",
-        "duration": "3 months",
-        "students": 25,
-        "rating": 4.3,
-        "price": "₦8,000",
-        "coverImage": "https://th.bing.com/th/id/OIG1.PjvmynR_NuFyIk4l2Rx1?w=270&h=270&c=6&r=0&o=5&pid=ImgGn",
-        "links": [
-            "https://www.youtube.com/watch?v=BNbPsiCGQzw&list=WL&index=289"
-        ]
-    },
-    {
-        "title": "Project Management Course (PMP)",
-        "duration": "6 months",
-        "students": 25,
-        "rating": 4.7,
-        "price": "₦13,000",
-        "coverImage": "https://th.bing.com/th/id/OIG3.F2c3pjNYcDG0cPwgPnLL?w=270&h=270&c=6&r=0&o=5&pid=ImgGn",
-        "links": [
-            "https://www.youtube.com/watch?v=JP-bUTR315M&list=WL&index=300",
-            "https://www.youtube.com/watch?v=JQj6AOpbi9g&list=WL&index=330"
-        ]
-    },
-    {
-        "title": "Business Analysis Course",
-        "duration": "5 months",
-        "students": 25,
-        "rating": 4.6,
-        "price": "₦10,000",
-        "coverImage": "https://th.bing.com/th/id/OIG3.ZJ4wDFVoondCFsWqj__s?w=270&h=270&c=6&r=0&o=5&pid=ImgGn",
-        "links": [
-            "https://www.youtube.com/watch?v=OnwhPsfbMmU&list=WL&index=405&t=18s",
-            "https://www.youtube.com/watch?v=fTq464WHmps&list=WL&index=316",
-            "https://www.youtube.com/watch?v=odSlmIfNswQ"
-        ]
-    },
-    {
-        "title": "Microsoft Power Platform Fundamentals",
-        "duration": "3 months",
-        "students": 25,
-        "rating": 4.5,
-        "price": "₦9,000",
-        "coverImage": "https://th.bing.com/th/id/OIG2.8ft3_AtQA.dZa6YyggTf?w=270&h=270&c=6&r=0&o=5&pid=ImgGn",
-        "links": [
-            "https://www.youtube.com/watch?v=ZTPcRWK0ytE&list=WL&index=332&t=311s"
-        ]
-    },
-    {
-        "title": "Database Engineering Complete Course",
-        "duration": "6 months",
-        "students": 25,
-        "rating": 4.8,
-        "price": "₦15,000",
-        "coverImage": "https://th.bing.com/th/id/OIG1._aF7ozcC8CkRjvkPEiwY?w=270&h=270&c=6&r=0&o=5&pid=ImgGn",
-        "links": [
-            "https://www.youtube.com/watch?v=iwRneX7GIGI&list=WL&index=369"
-        ]
-    },
-    {
-        "title": "SQL Course for Beginners",
-        "duration": "3 months",
-        "students": 25,
-        "rating": 4.4,
-        "price": "₦8,000",
-        "coverImage": "https://th.bing.com/th/id/OIG1...2JODnViTl2v1dcyN.A?w=270&h=270&c=6&r=0&o=5&pid=ImgGn",
-        "links": [
-            "https://www.youtube.com/watch?v=HXV3zeQKqGY&list=WL&index=375&t=33s"
-        ]
-    },
-    {
-        "title": "Agile Methodology Tutorial for Beginners",
-        "duration": "2 months",
-        "students": 25,
-        "rating": 4.3,
-        "price": "₦7,000",
-        "coverImage": "https://th.bing.com/th/id/OIG4.w.bW5uUff6VJHaYJ6lU5?w=270&h=270&c=6&r=0&o=5&pid=ImgGn",
-        "links": [
-            "https://www.youtube.com/watch?v=_-00CNH3q2U"
-        ]
-    },
-    {
-        "title": "How to Make TikTok Videos for Beginners",
-        "duration": "1 month",
-        "students": 25,
-        "rating": 4.6,
-        "price": "₦6,000",
-        "coverImage": "https://th.bing.com/th/id/OIG4.GK9lcOxCfx0It09MiTZd?w=270&h=270&c=6&r=0&o=5&pid=ImgGn",
-        "links": [
-            "https://www.youtube.com/watch?v=FFL-mgdyOg8&list=WL&index=3&t=7s"
-        ]
-    },
-    {
-        "title": "How to Make YouTube Videos for Beginners",
-        "duration": "2 months",
-        "students": 25,
-        "rating": 4.7,
-        "price": "₦7,500",
-        "coverImage": "https://th.bing.com/th/id/OIG4.Eht0R0__PP03e2DR_0zW?w=270&h=270&c=6&r=0&o=5&pid=ImgGn",
-        "links": [
-            "https://www.youtube.com/watch?v=ofHZL9uXT1w&list=WL&index=4&t=132s"
-        ]
-    },
-    {
-        "title": "C# .NET  for Beginners",
-        "duration": "4 months",
-        "students": 85,
-        "rating": 4.7,
-        "price": "₦7,500",
-        "coverImage": "https://th.bing.com/th/id/OIG2.M2lCYSWIYqqalqGV3.RT?w=270&h=270&c=6&r=0&o=5&pid=ImgGn",
-        "links": [
-            "https://www.youtube.com/watch?v=ofHZL9uXT1w&list=WL&index=4&t=132s"
-        ]
-    },
-    {
-        "title": "BlockChain Course",
-        "duration": "4 months",
-        "students": 85,
-        "rating": 4.7,
-        "price": "₦7,500",
-        "coverImage": "https://th.bing.com/th/id/OIG3.KrmoDhhgL_F7sd.A2ok9?w=270&h=270&c=6&r=0&o=5&pid=ImgGn",
-        "links": [
-            "https://www.youtube.com/watch?v=ofHZL9uXT1w&list=WL&index=4&t=132s"
-        ]
-    }
+  {
+    "id": "aws-bootcamp",
+    "title": "AWS Complete Bootcamp Course",
+    "code": "AWS",
+    "category": "cloud",
+    "level": "Intermediate",
+    "duration": "4 months",
+    "rating": 4.5,
+    "price": 9000,
+    "summary": "Set up, secure and pay for real workloads on Amazon Web Services.",
+    "outcomes": [
+      "Launch servers and storage you can explain",
+      "Lock accounts down with roles and policies",
+      "Read a bill and cut it"
+    ],
+    "lessons": [
+      "How the cloud is sold",
+      "Accounts, roles and policies",
+      "Servers with EC2",
+      "Storage with S3",
+      "Networks and firewalls",
+      "Databases on RDS",
+      "Watching cost and uptime",
+      "Project: host a small shop"
+    ],
+    "links": [
+      "https://www.youtube.com/watch?v=zA8guDqfv40&list=WL&index=5"
+    ]
+  },
+  {
+    "id": "it-fundamentals",
+    "title": "CompTIA IT Fundamentals",
+    "code": "IT",
+    "category": "cloud",
+    "level": "Beginner",
+    "duration": "1 hr 30 min",
+    "rating": 4.5,
+    "price": 7000,
+    "summary": "The parts of a computer, a network and a help desk, explained from zero.",
+    "outcomes": [
+      "Name and replace common hardware",
+      "Explain how a device gets online",
+      "Fix the ten faults people report most"
+    ],
+    "lessons": [
+      "Inside a computer",
+      "Operating systems",
+      "Networks at home and work",
+      "Keeping devices safe",
+      "Fault finding"
+    ],
+    "links": [
+      "https://www.youtube.com/watch?v=WWbP246ZWck&list=WL&index=6"
+    ]
+  },
+  {
+    "id": "day-trading-basics",
+    "title": "Day Trading from Zero",
+    "code": "TRADE",
+    "category": "business",
+    "level": "Beginner",
+    "duration": "2 months",
+    "rating": 4,
+    "price": 10000,
+    "summary": "How markets move, how orders work, and how people lose money. Education only, not financial advice.",
+    "outcomes": [
+      "Read a price chart",
+      "Size a trade so one loss does not end you",
+      "Keep a trading journal"
+    ],
+    "lessons": [
+      "What a market is",
+      "Orders and spreads",
+      "Reading charts",
+      "Risk before reward",
+      "Practice on paper",
+      "Review your journal"
+    ],
+    "links": [
+      "https://www.youtube.com/watch?v=UvXnnFPB1TY&list=WL&index=11"
+    ]
+  },
+  {
+    "id": "power-bi",
+    "title": "Power BI Full Course for Beginners",
+    "code": "BI",
+    "category": "data",
+    "level": "Beginner",
+    "duration": "3 months",
+    "rating": 4.8,
+    "price": 15000,
+    "summary": "Turn a messy spreadsheet into a report your manager opens every Monday.",
+    "outcomes": [
+      "Clean and join data",
+      "Write the DAX measures that matter",
+      "Publish and share a dashboard"
+    ],
+    "lessons": [
+      "Get data in",
+      "Clean it with Power Query",
+      "Model your tables",
+      "First measures in DAX",
+      "Choosing the right chart",
+      "Publish and refresh",
+      "Project: sales dashboard"
+    ],
+    "links": [
+      "https://www.youtube.com/watch?v=31ORJa4WO9s&list=WL&index=21"
+    ]
+  },
+  {
+    "id": "python-for-beginners",
+    "title": "Python Full Course for Beginners",
+    "code": "PY",
+    "category": "software",
+    "level": "Beginner",
+    "duration": "6 months",
+    "rating": 4.7,
+    "price": 12000,
+    "summary": "Write your first script, then keep going until you have built three useful ones.",
+    "outcomes": [
+      "Write and run Python on your own machine",
+      "Work with files, lists and APIs",
+      "Finish three small projects"
+    ],
+    "lessons": [
+      "Set up and say hello",
+      "Variables and decisions",
+      "Loops and lists",
+      "Functions",
+      "Files and errors",
+      "Using an API",
+      "Project: expense tracker",
+      "Project: price checker"
+    ],
+    "links": [
+      "https://www.youtube.com/watch?v=H2EJuAcrZYU&list=WL&index=162"
+    ]
+  },
+  {
+    "id": "cybersecurity",
+    "title": "Cybersecurity for Beginners",
+    "code": "SEC",
+    "category": "cloud",
+    "level": "Beginner",
+    "duration": "5 months",
+    "rating": 4.6,
+    "price": 14000,
+    "summary": "How attacks happen and the everyday habits and tools that stop them.",
+    "outcomes": [
+      "Spot phishing and weak setups",
+      "Harden a laptop and a router",
+      "Write a simple incident report"
+    ],
+    "lessons": [
+      "Who attacks and why",
+      "Passwords and sign-in",
+      "Phishing and fraud",
+      "Securing a network",
+      "Scanning your own systems",
+      "Responding to an incident"
+    ],
+    "links": [
+      "https://www.youtube.com/watch?v=s19BxFpoSd0&list=WL&index=177",
+      "https://www.youtube.com/watch?v=6KZyR1xJvY0&list=WL&index=386&t=18s"
+    ]
+  },
+  {
+    "id": "devops",
+    "title": "DevOps Engineering Course for Beginners",
+    "code": "OPS",
+    "category": "cloud",
+    "level": "Intermediate",
+    "duration": "4 months",
+    "rating": 4.4,
+    "price": 11000,
+    "summary": "Take an app from a laptop to a server, and do it again tomorrow without fear.",
+    "outcomes": [
+      "Package an app in a container",
+      "Build a pipeline that tests and ships",
+      "Watch a service and roll back"
+    ],
+    "lessons": [
+      "What DevOps changes",
+      "Linux you will use daily",
+      "Git for teams",
+      "Containers with Docker",
+      "Pipelines",
+      "Monitoring",
+      "Project: ship a web app"
+    ],
+    "links": [
+      "https://www.youtube.com/watch?v=j5Zsa_eOXeY&list=WL&index=270"
+    ]
+  },
+  {
+    "id": "it-support",
+    "title": "IBM IT Support Course",
+    "code": "HELP",
+    "category": "cloud",
+    "level": "Beginner",
+    "duration": "3 months",
+    "rating": 4.3,
+    "price": 8000,
+    "summary": "The skills a first-line support desk tests for: tickets, tools and tone.",
+    "outcomes": [
+      "Log and close a ticket well",
+      "Set up users and devices",
+      "Explain a fix in plain words"
+    ],
+    "lessons": [
+      "The support desk",
+      "Tickets and priorities",
+      "Accounts and access",
+      "Printers, Wi-Fi and the rest",
+      "Talking to people"
+    ],
+    "links": [
+      "https://www.youtube.com/watch?v=BNbPsiCGQzw&list=WL&index=289"
+    ]
+  },
+  {
+    "id": "project-management",
+    "title": "Project Management Course (PMP)",
+    "code": "PM",
+    "category": "business",
+    "level": "Intermediate",
+    "duration": "6 months",
+    "rating": 4.7,
+    "price": 13000,
+    "summary": "Plan work, keep it on track and tell people the truth about dates.",
+    "outcomes": [
+      "Write a plan people follow",
+      "Run a risk register",
+      "Prepare for the PMP exam outline"
+    ],
+    "lessons": [
+      "What a project is",
+      "Scope and stakeholders",
+      "Schedules that survive",
+      "Money",
+      "Risk",
+      "Reporting",
+      "Closing out",
+      "Exam practice"
+    ],
+    "links": [
+      "https://www.youtube.com/watch?v=JP-bUTR315M&list=WL&index=300",
+      "https://www.youtube.com/watch?v=JQj6AOpbi9g&list=WL&index=330"
+    ]
+  },
+  {
+    "id": "business-analysis",
+    "title": "Business Analysis Course",
+    "code": "BA",
+    "category": "business",
+    "level": "Beginner",
+    "duration": "5 months",
+    "rating": 4.6,
+    "price": 10000,
+    "summary": "Find out what the business needs and write it down so a team can build it.",
+    "outcomes": [
+      "Run an interview that gets answers",
+      "Map a process",
+      "Write requirements a developer can test"
+    ],
+    "lessons": [
+      "The analyst's job",
+      "Asking good questions",
+      "Mapping a process",
+      "Writing requirements",
+      "Working with developers",
+      "Project: fix a checkout"
+    ],
+    "links": [
+      "https://www.youtube.com/watch?v=OnwhPsfbMmU&list=WL&index=405&t=18s",
+      "https://www.youtube.com/watch?v=fTq464WHmps&list=WL&index=316",
+      "https://www.youtube.com/watch?v=odSlmIfNswQ"
+    ]
+  },
+  {
+    "id": "power-platform",
+    "title": "Microsoft Power Platform Fundamentals",
+    "code": "PWR",
+    "category": "business",
+    "level": "Beginner",
+    "duration": "3 months",
+    "rating": 4.5,
+    "price": 9000,
+    "summary": "Build small apps and automations at work without writing much code.",
+    "outcomes": [
+      "Build a form app",
+      "Automate an approval",
+      "Know when to call a developer"
+    ],
+    "lessons": [
+      "The four tools",
+      "Your first app",
+      "Your first flow",
+      "Sharing data safely",
+      "Project: leave requests"
+    ],
+    "links": [
+      "https://www.youtube.com/watch?v=ZTPcRWK0ytE&list=WL&index=332&t=311s"
+    ]
+  },
+  {
+    "id": "database-engineering",
+    "title": "Database Engineering Complete Course",
+    "code": "DB",
+    "category": "data",
+    "level": "Advanced",
+    "duration": "6 months",
+    "rating": 4.8,
+    "price": 15000,
+    "summary": "What a database does under load, and how to design one that keeps up.",
+    "outcomes": [
+      "Design tables that last",
+      "Use indexes on purpose",
+      "Back up, restore and prove it"
+    ],
+    "lessons": [
+      "Storage and pages",
+      "Design and normal forms",
+      "Indexes",
+      "Transactions and locks",
+      "Reading a query plan",
+      "Replication",
+      "Backups",
+      "Project: design a wallet"
+    ],
+    "links": [
+      "https://www.youtube.com/watch?v=iwRneX7GIGI&list=WL&index=369"
+    ]
+  },
+  {
+    "id": "sql-for-beginners",
+    "title": "SQL Course for Beginners",
+    "code": "SQL",
+    "category": "data",
+    "level": "Beginner",
+    "duration": "3 months",
+    "rating": 4.4,
+    "price": 8000,
+    "summary": "Ask a database a question and trust the answer.",
+    "outcomes": [
+      "Select, filter and sort",
+      "Join tables with confidence",
+      "Summarise sales by week or state"
+    ],
+    "lessons": [
+      "Tables and rows",
+      "Select and filter",
+      "Sort and limit",
+      "Joins",
+      "Group and count",
+      "Changing data safely",
+      "Project: shop report"
+    ],
+    "links": [
+      "https://www.youtube.com/watch?v=HXV3zeQKqGY&list=WL&index=375&t=33s"
+    ]
+  },
+  {
+    "id": "agile",
+    "title": "Agile Methodology Tutorial for Beginners",
+    "code": "AGILE",
+    "category": "business",
+    "level": "Beginner",
+    "duration": "2 months",
+    "rating": 4.3,
+    "price": 7000,
+    "summary": "Work in short cycles, show progress often, and skip the theatre.",
+    "outcomes": [
+      "Run a sprint",
+      "Write a user story",
+      "Hold a retro that changes something"
+    ],
+    "lessons": [
+      "Why short cycles",
+      "Scrum in one hour",
+      "Kanban",
+      "Stories and estimates",
+      "Better retros"
+    ],
+    "links": [
+      "https://www.youtube.com/watch?v=_-00CNH3q2U"
+    ]
+  },
+  {
+    "id": "tiktok-videos",
+    "title": "How to Make TikTok Videos for Beginners",
+    "code": "CLIP",
+    "category": "creator",
+    "level": "Beginner",
+    "duration": "1 month",
+    "rating": 4.6,
+    "price": 6000,
+    "summary": "Plan, shoot and edit short videos on the phone you already have.",
+    "outcomes": [
+      "Hook people in two seconds",
+      "Edit on your phone",
+      "Read your numbers"
+    ],
+    "lessons": [
+      "Pick a lane",
+      "Hooks",
+      "Light and sound",
+      "Editing on a phone",
+      "Post and learn"
+    ],
+    "links": [
+      "https://www.youtube.com/watch?v=FFL-mgdyOg8&list=WL&index=3&t=7s"
+    ]
+  },
+  {
+    "id": "youtube-videos",
+    "title": "How to Make YouTube Videos for Beginners",
+    "code": "TUBE",
+    "category": "creator",
+    "level": "Beginner",
+    "duration": "2 months",
+    "rating": 4.7,
+    "price": 7500,
+    "summary": "From first idea to a published video, with a plan for the next ten.",
+    "outcomes": [
+      "Script and shoot a ten-minute video",
+      "Make a title and thumbnail that fit",
+      "Plan a month of uploads"
+    ],
+    "lessons": [
+      "Choosing a channel idea",
+      "Scripts",
+      "Shooting at home",
+      "Editing",
+      "Titles and thumbnails",
+      "Planning uploads"
+    ],
+    "links": [
+      "https://www.youtube.com/watch?v=ofHZL9uXT1w&list=WL&index=4&t=132s"
+    ]
+  },
+  {
+    "id": "csharp-dotnet",
+    "title": "C# .NET for Beginners",
+    "code": "C#",
+    "category": "software",
+    "level": "Beginner",
+    "duration": "4 months",
+    "rating": 4.7,
+    "price": 7500,
+    "summary": "Learn C# by building a small web API and the page that calls it.",
+    "outcomes": [
+      "Write C# with confidence",
+      "Build and test a web API",
+      "Store data with Entity Framework"
+    ],
+    "lessons": [
+      "Set up .NET",
+      "Types and logic",
+      "Classes",
+      "Your first web API",
+      "Saving data",
+      "Signing users in",
+      "Project: to-do service"
+    ],
+    "links": [
+      "https://www.youtube.com/watch?v=ofHZL9uXT1w&list=WL&index=4&t=132s"
+    ]
+  },
+  {
+    "id": "blockchain",
+    "title": "Blockchain Course",
+    "code": "CHAIN",
+    "category": "software",
+    "level": "Intermediate",
+    "duration": "4 months",
+    "rating": 4.7,
+    "price": 7500,
+    "summary": "What a blockchain is good at, what it is not, and how a simple contract works.",
+    "outcomes": [
+      "Explain blocks, keys and wallets",
+      "Deploy a contract to a test network",
+      "Judge when a database is better"
+    ],
+    "lessons": [
+      "The problem it solves",
+      "Keys and wallets",
+      "Blocks and consensus",
+      "Smart contracts",
+      "Test networks",
+      "Project: a voting contract"
+    ],
+    "links": [
+      "https://www.youtube.com/watch?v=ofHZL9uXT1w&list=WL&index=4&t=132s"
+    ]
+  }
 ]
